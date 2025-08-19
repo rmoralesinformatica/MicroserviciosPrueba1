@@ -1,0 +1,29 @@
+# Compilados y build
+target/
+build/
+
+# IDEs
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+*.log
+*.tmp
+
+# Maven/Gradle
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Credenciales (¡no subas secretos!)
+application-*.local.yml
+application-*.local.properties
+.env
